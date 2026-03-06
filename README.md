@@ -11,3 +11,4 @@ A Java-based inventory management system that utilizes Binary Search Tree (BST) 
 3. Compile all Java files:
    ```bash
    javac *.java
+   '''
